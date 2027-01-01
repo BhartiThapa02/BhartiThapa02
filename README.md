@@ -21,7 +21,7 @@
 - 🛒 Shopify Theme Development and E-commerce Websites
 - ⚙️ Building Web Applications using Django and Flask
 - 🎨 Responsive UI Design with HTML, CSS, JavaScript, and Tailwind
-- 💡 Turning Ideas into Functional and Scalable Web Solutions <br>
+- 💡 Turning ideas into working web projects, and learning with each one <br>
 
 </td>
 
