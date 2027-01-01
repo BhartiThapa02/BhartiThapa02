@@ -50,7 +50,7 @@
 
 📧 **Email:** bhartithapa6538@gmail.com  
 🔗 **LinkedIn:** https://www.linkedin.com/in/bharti-thapa-web-developer  
-🧑‍💻 **Portfolio:** https://bhartithapa.space  
+🧑‍💻 **Portfolio:** https://bhartithapa02.github.io.
 
 ## 🐍 Contribution Activity :
 
